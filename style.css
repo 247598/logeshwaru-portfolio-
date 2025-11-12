@@ -1,0 +1,46 @@
+:root{
+  --blue: #003399;
+  --blue-2: #0055cc;
+  --bg: #f9fbff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --container-width: 1000px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:var(--text); background:var(--bg); line-height:1.6}
+.container{max-width:var(--container-width); margin:0 auto; padding:20px}
+.site-header{background:var(--blue); color:#fff}
+.header-inner{display:flex; align-items:center; justify-content:space-between}
+.brand{font-weight:700; color:#fff; text-decoration:none; font-size:1.25rem}
+.primary-nav ul{list-style:none; display:flex; gap:18px; margin:0; padding:0}
+.primary-nav a{color:#fff; text-decoration:none; padding:14px 8px; display:inline-block}
+.menu-toggle{display:none; background:transparent; border:none; color:#fff; font-size:1.25rem}
+.hero{padding:40px 0}
+.hero-inner{display:flex; gap:30px; align-items:center}
+.photo-col img{width:260px; height:260px; object-fit:cover; border-radius:8px; border:6px solid var(--blue)}
+.intro-col{flex:1}
+.lead{font-size:1.05rem; color:var(--muted)}
+.accent{color:var(--blue)}
+.btn{display:inline-block; padding:10px 16px; border-radius:8px; text-decoration:none}
+.btn.primary{background:var(--blue); color:#fff}
+.btn.outline{border:1px solid var(--blue); color:var(--blue); background:transparent}
+.quick-links{list-style:none; margin-top:16px; padding:0; color:var(--muted)}
+.quick-links li{margin-bottom:6px}
+.content{padding:40px 0}
+.skills-list{list-style:none; padding:0}
+.project-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+.project-card{background:#fff; padding:18px; border-radius:10px; box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+.site-footer{background:var(--blue); color:#fff; padding:18px; text-align:center; margin-top:40px}
+.courses-list{list-style:disc; margin-left:18px}
+.contact-list{list-style:none; padding:0}
+.contact-list li{margin-bottom:8px}
+
+@media (max-width:900px){
+  .project-grid{grid-template-columns:1fr}
+  .hero-inner{flex-direction:column}
+  .photo-col img{width:200px; height:200px}
+  .menu-toggle{display:block}
+  .primary-nav{display:none}
+  .primary-nav.open{display:block; background:var(--blue); padding:10px; border-radius:8px}
+  .primary-nav ul{flex-direction:column}
+}
